@@ -1,2 +1,8 @@
 *.o
 mdriver
+.DS_Store
+*.swp
+*.swo
+*.tmp
+core
+vgcore.*
